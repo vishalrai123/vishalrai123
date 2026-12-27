@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" fill="none" role="img" aria-label="Three Core Engineering Pillars">
+  <title>Core Engineering Pillars</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Pillar 1 -->
+  <rect x="0.75" y="0.75" width="281.5" height="154.5" rx="14" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1.5"/>
+  <rect x="20" y="20" width="28" height="28" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="34" y="38.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#2348F5">01</text>
+  <text x="20" y="72" class="sans" font-size="14.5" font-weight="700" fill="#14161A">AI-Assisted Engineering</text>
+  <text x="20" y="95" class="sans" font-size="11.8" fill="#5B616E">Org-wide MCP servers, reusable agent</text>
+  <text x="20" y="112" class="sans" font-size="11.8" fill="#5B616E">skills, and a 5-stage agentic lifecycle</text>
+  <text x="20" y="129" class="sans" font-size="11.8" fill="#5B616E">with human approval checkpoints.</text>
+
+  <!-- Pillar 2 -->
+  <rect x="299.25" y="0.75" width="281.5" height="154.5" rx="14" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1.5"/>
+  <rect x="318.5" y="20" width="28" height="28" rx="8" fill="#F2F3F6" stroke="#E4E6EB" stroke-width="1"/>
+  <text x="332.5" y="38.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#14161A">02</text>
+  <text x="318.5" y="72" class="sans" font-size="14.5" font-weight="700" fill="#14161A">Full-Stack &amp; Platform</text>
+  <text x="318.5" y="95" class="sans" font-size="11.8" fill="#5B616E">Multi-tenant Spring Boot framework,</text>
+  <text x="318.5" y="112" class="sans" font-size="11.8" fill="#5B616E">Spring Batch, React micro-frontends,</text>
+  <text x="318.5" y="129" class="sans" font-size="11.8" fill="#5B616E">and sub-40 ms p95 performance tuning.</text>
+
+  <!-- Pillar 3 -->
+  <rect x="597.75" y="0.75" width="281.5" height="154.5" rx="14" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1.5"/>
+  <rect x="617" y="20" width="28" height="28" rx="8" fill="#E6F6EF" stroke="#B8E4D0" stroke-width="1"/>
+  <text x="631" y="38.5" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#0A7B52">03</text>
+  <text x="617" y="72" class="sans" font-size="14.5" font-weight="700" fill="#14161A">DevOps &amp; Automation</text>
+  <text x="617" y="95" class="sans" font-size="11.8" fill="#5B616E">AWS CloudFormation IaC, EKS + Helm,</text>
+  <text x="617" y="112" class="sans" font-size="11.8" fill="#5B616E">Jenkins/GitLab CI, Grafana &amp; ELK stacks,</text>
+  <text x="617" y="129" class="sans" font-size="11.8" fill="#5B616E">and gated Liquibase DB releases.</text>
+</svg>

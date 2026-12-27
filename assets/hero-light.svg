@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" fill="none" role="img" aria-label="Vishal Rai — Software Engineer">
+  <title>Vishal Rai — Software Engineer · FinTech Platform &amp; AI-Assisted Engineering</title>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes flow {
+      0% { stroke-dashoffset: 24; opacity: 0.35; }
+      50% { opacity: 1; }
+      100% { stroke-dashoffset: 0; opacity: 0.35; }
+    }
+    .pulse-line {
+      stroke-dasharray: 4 4;
+      animation: flow 2.8s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-line { animation: none; stroke-dasharray: none; }
+    }
+  </style>
+
+  <!-- Subtle outer frame (Porcelain Light) -->
+  <rect x="0.75" y="0.75" width="878.5" height="246.5" rx="16" fill="#FFFFFF" stroke="#E4E6EB" stroke-width="1.5"/>
+
+  <!-- Top workbench bar -->
+  <rect x="1.5" y="1.5" width="877" height="40" rx="15" fill="#FAFAFB"/>
+  <rect x="1.5" y="28" width="877" height="14" fill="#FAFAFB"/>
+  <line x1="1" y1="42" x2="879" y2="42" stroke="#E4E6EB" stroke-width="1"/>
+
+  <!-- Brand dot + breadcrumb -->
+  <rect x="24" y="16" width="10" height="10" rx="2.5" fill="#2348F5"/>
+  <text x="42" y="25" class="mono" font-size="11.5" font-weight="600" fill="#14161A">vishalrai123</text>
+  <text x="128" y="25" class="mono" font-size="11.5" fill="#8B929E">/ profile</text>
+
+  <!-- Top-right context pill -->
+  <rect x="652" y="11" width="204" height="21" rx="10.5" fill="#E6F6EF" stroke="#B8E4D0" stroke-width="1"/>
+  <text x="754" y="25" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#0A7B52">NRIFT India · Kolkata, IN</text>
+
+  <!-- Left column: Identity & intro -->
+  <text x="32" y="96" class="sans" font-size="38" font-weight="700" letter-spacing="-1.1" fill="#14161A">Vishal Rai</text>
+  <text x="32" y="122" class="sans" font-size="14.5" font-weight="600" fill="#2348F5">Software Engineer · FinTech Platform &amp; AI-Assisted Engineering</text>
+
+  <text x="32" y="152" class="sans" font-size="13.5" fill="#5B616E">I build the microservice frameworks, cloud platforms, and pipelines FinTech</text>
+  <text x="32" y="172" class="sans" font-size="13.5" fill="#5B616E">teams ship on — and use AI agents, MCP servers, and automation to deliver</text>
+  <text x="32" y="192" class="sans" font-size="13.5" fill="#5B616E">them in a fraction of the usual effort.</text>
+
+  <!-- Bottom metadata chips -->
+  <g transform="translate(32, 208)">
+    <rect x="0" y="0" width="90" height="23" rx="6" fill="#F2F3F6" stroke="#E4E6EB" stroke-width="1"/>
+    <text x="45" y="15" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#14161A">3+ yrs exp</text>
+
+    <rect x="98" y="0" width="132" height="23" rx="6" fill="#F2F3F6" stroke="#E4E6EB" stroke-width="1"/>
+    <text x="164" y="15" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#14161A">Java 25 · Spring</text>
+
+    <rect x="238" y="0" width="118" height="23" rx="6" fill="#F2F3F6" stroke="#E4E6EB" stroke-width="1"/>
+    <text x="297" y="15" text-anchor="middle" class="mono" font-size="10.5" font-weight="500" fill="#14161A">AWS · EKS · Helm</text>
+
+    <rect x="364" y="0" width="132" height="23" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="430" y="15" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#1C3ED6">MCP · Claude Code</text>
+  </g>
+
+  <!-- Vertical subtle divider -->
+  <line x1="572" y1="62" x2="572" y2="230" stroke="#E4E6EB" stroke-width="1"/>
+
+  <!-- Right column: Clean System Architecture Schematic -->
+  <g transform="translate(592, 62)">
+    <!-- Background dot grid -->
+    <rect x="0" y="0" width="262" height="168" rx="12" fill="#FAFAFB" stroke="#E4E6EB" stroke-width="1"/>
+    <text x="14" y="19" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#5B616E">SYSTEM STACK TOPOLOGY</text>
+
+    <!-- Node 1: AI / Agent Layer -->
+    <rect x="14" y="30" width="234" height="34" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <rect x="24" y="42" width="10" height="10" rx="2.5" fill="#2348F5"/>
+    <text x="42" y="46" class="sans" font-size="10.5" font-weight="600" fill="#14161A">AI Agents &amp; MCP Servers</text>
+    <text x="42" y="58" class="mono" font-size="8.8" fill="#1C3ED6">Cartographer · spec-sync · Skills</text>
+
+    <!-- Connector 1 -> 2 -->
+    <line x1="131" y1="64" x2="131" y2="80" stroke="#CFD4DC" stroke-width="1.5"/>
+    <line x1="131" y1="64" x2="131" y2="80" stroke="#2348F5" stroke-width="1.5" class="pulse-line"/>
+
+    <!-- Node 2: Platform Layer -->
+    <rect x="14" y="80" width="234" height="34" rx="8" fill="#FFFFFF" stroke="#CFD4DC" stroke-width="1"/>
+    <rect x="24" y="92" width="10" height="10" rx="2.5" fill="#14161A"/>
+    <text x="42" y="96" class="sans" font-size="10.5" font-weight="600" fill="#14161A">Core Microservice Platform</text>
+    <text x="42" y="108" class="mono" font-size="8.8" fill="#5B616E">Spring Boot 4 · Kafka · React MFE</text>
+
+    <!-- Connector 2 -> 3 -->
+    <line x1="131" y1="114" x2="131" y2="128" stroke="#CFD4DC" stroke-width="1.5"/>
+    <line x1="131" y1="114" x2="131" y2="128" stroke="#0A7B52" stroke-width="1.5" class="pulse-line"/>
+
+    <!-- Node 3: Cloud & Delivery -->
+    <rect x="14" y="128" width="234" height="29" rx="8" fill="#E6F6EF" stroke="#B8E4D0" stroke-width="1"/>
+    <rect x="24" y="138" width="9" height="9" rx="2.5" fill="#0A7B52"/>
+    <text x="42" y="146" class="mono" font-size="9.2" font-weight="600" fill="#0A7B52">AWS · EKS · Liquibase · Grafana</text>
+  </g>
+</svg>
