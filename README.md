@@ -54,13 +54,13 @@
     </td>
     <td width="50%" valign="top">
       <p>
-        <strong><a href="https://github.com/vishalrai123/spec-sync">spec-sync</a></strong>
-        &nbsp;<code>Open Source</code>&nbsp;<code>Claude Plugin</code>
+        <strong><a href="https://github.com/vishalrai123/ancilla">ancilla</a></strong>
+        &nbsp;<code>Open Source</code>&nbsp;<code>Agent Plugin</code>
       </p>
-      <p>Zero-dependency plugin that keeps business requirements (BRDs), use cases, and code in sync. Generates any artifact from another, links use cases to the exact methods behind them, and reports which side drifted.</p>
+      <p>Zero-dependency plugin for Claude Code &amp; Google Antigravity that keeps business requirements (BRDs), use cases, and code in sync. Generates any artifact from another, links use cases to the exact methods behind them, and reports which side drifted.</p>
       <p>
-        <a href="https://github.com/vishalrai123/spec-sync">Repo</a> ·
-        <a href="https://vishalrai123.github.io/spec-sync/">Docs ↗</a>
+        <a href="https://github.com/vishalrai123/ancilla">Repo</a> ·
+        <a href="https://vishalrai123.github.io/ancilla/">Docs ↗</a>
       </p>
     </td>
   </tr>
