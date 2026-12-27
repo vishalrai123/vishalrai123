@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-vishal--rai--swe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:rai.vishal0801@gmail.com">
-    <img src="https://img.shields.io/badge/Email-rai.vishal0801%40gmail.com-0A7B52?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-0A7B52?style=for-the-badge&logo=gmail&logoColor=white" alt="Email rai.vishal0801@gmail.com" />
   </a>
 </p>
 
@@ -135,8 +135,8 @@
     <td width="28%"><strong>Languages &amp; Core</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,ts,js,bash,html,css&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=java,python,ts,js,bash,html,css&theme=light" height="32" alt="Java, Python, TypeScript, JavaScript, Bash, HTML, CSS" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cbash%2Chtml%2Ccss&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=java%2Cpython%2Cts%2Cjs%2Cbash%2Chtml%2Ccss&theme=light" height="32" alt="Java, Python, TypeScript, JavaScript, Bash, HTML, CSS" />
       </picture>
       <br />
       <sub><code>Java 25</code> · <code>Python</code> · <code>TypeScript</code> · <code>SQL</code> · <code>Bash</code></sub>
@@ -146,8 +146,8 @@
     <td><strong>Backend &amp; Messaging</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,kafka,redis,fastapi,nodejs&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=spring,kafka,redis,fastapi,nodejs&theme=light" height="32" alt="Spring, Kafka, Redis, FastAPI, Node.js" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Ckafka%2Credis%2Cfastapi%2Cnodejs&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=spring%2Ckafka%2Credis%2Cfastapi%2Cnodejs&theme=light" height="32" alt="Spring, Kafka, Redis, FastAPI, Node.js" />
       </picture>
       <br />
       <sub><code>Spring Boot 4</code> · <code>Spring Cloud</code> · <code>Spring Security</code> · <code>OAuth2 / OIDC</code> · <code>Spring Batch</code> · <code>Resilience4j</code></sub>
@@ -157,8 +157,8 @@
     <td><strong>Cloud, K8s &amp; DevOps</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,kubernetes,docker,jenkins,gitlab,git&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,jenkins,gitlab,git&theme=light" height="32" alt="AWS, Kubernetes, Docker, Jenkins, GitLab, Git" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ckubernetes%2Cdocker%2Cjenkins%2Cgitlab%2Cgit&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=aws%2Ckubernetes%2Cdocker%2Cjenkins%2Cgitlab%2Cgit&theme=light" height="32" alt="AWS, Kubernetes, Docker, Jenkins, GitLab, Git" />
       </picture>
       <br />
       <sub><code>Amazon EKS</code> · <code>Helm</code> · <code>CloudFormation</code> · <code>HashiCorp Vault</code> · <code>GitHub Actions</code> · <code>NGINX</code></sub>
@@ -168,8 +168,8 @@
     <td><strong>Data &amp; Observability</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,elasticsearch,grafana,prometheus&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=postgres,elasticsearch,grafana,prometheus&theme=light" height="32" alt="PostgreSQL, Elasticsearch, Grafana, Prometheus" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Celasticsearch%2Cgrafana%2Cprometheus&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=postgres%2Celasticsearch%2Cgrafana%2Cprometheus&theme=light" height="32" alt="PostgreSQL, Elasticsearch, Grafana, Prometheus" />
       </picture>
       <br />
       <sub><code>Oracle</code> · <code>Liquibase</code> · <code>OpenTelemetry</code> · <code>Loki / Tempo</code> · <code>ELK Stack</code> · <code>Gatling</code></sub>
@@ -179,8 +179,8 @@
     <td><strong>AI &amp; Frontend</strong></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
-        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" height="32" alt="React, Next.js, Tailwind CSS" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=dark" />
+        <img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=light" height="32" alt="React, Next.js, Tailwind CSS" />
       </picture>
       <br />
       <sub><code>MCP Servers</code> · <code>Claude Code</code> · <code>AI Agent Skills</code> · <code>Gemini Live</code> · <code>Module Federation</code> · <code>Playwright</code> · <code>JUnit / Mockito</code></sub>
